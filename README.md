@@ -1,16 +1,35 @@
-## Hi there 👋
+# Frankenstein Protocol™
 
-<!--
-**Frankenstein-Protocol/Frankenstein-Protocol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Activate The Machine**
 
-Here are some ideas to get you started:
+Frankenstein Protocol™ is an independent AI software project focused on agentic automation, secure infrastructure, auditability, and operator-grade control.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Direction
+
+- Agentic automation
+- Secure infrastructure
+- Audit trails
+- Operator-grade control
+- Transparent workflows
+- Human override by design
+
+## Principles
+
+- No opaque automation
+- No unnecessary access
+- Observable systems
+- Auditable logic
+- Operator-controlled execution
+- Security-first infrastructure
+
+## Public Links
+
+- Website: https://frankensteinprotocol.com
+- X: https://x.com/FrankensteinHQ
+- Email: contact@frankensteinprotocol.com
+- Security: security@frankensteinprotocol.com
+- Legal: legal@frankensteinprotocol.com
+
+## Disclaimer
+
+Independent project. Not affiliated with Anthropic, Claude, OpenAI, or any other AI provider. Trademarks belong to their respective owners.
