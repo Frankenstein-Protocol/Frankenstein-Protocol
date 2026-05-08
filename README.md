@@ -32,4 +32,4 @@ Frankenstein Protocol™ is an independent AI software project focused on agenti
 
 ## Disclaimer
 
-Independent project. Not affiliated with Anthropic, Claude, OpenAI, or any other AI provider. Trademarks belong to their respective owners.
+Independent project. Not affiliated with, endorsed by, or sponsored by any third-party AI provider. Third-party trademarks belong to their respective owners.
